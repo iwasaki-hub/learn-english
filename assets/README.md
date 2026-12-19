@@ -15,7 +15,9 @@
 
 ![カフェ編の7場面](cafe/check.jpg)
 
-## 空港編「Could you help me?」
+## 旧・成田出発編「Could you help me?」
+
+以下は旧稿用の素材。[バンクーバー到着編](../episodes/s01e01/README.md)の画像は未制作。
 
 [本編用の26枚（16:9）](airport/scenes) · [台詞と画像番号の対応表](airport/scene-guide.txt) · [上下2カットずつの原画13枚](airport/originals)
 

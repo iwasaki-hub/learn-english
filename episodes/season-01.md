@@ -2,12 +2,12 @@
 
 [第1話の演出稿](../scripts/s01e01/direction.txt) · [読み上げ稿](../scripts/s01e01/voice.txt)
 
-ミカが新しい街でエミリーと出会う。毎回の冒頭で、今いる場所と二人の目的を伝える。前回を知らなくても困りごとと結末がわかるようにし、次回には約束や小道具を一つ持ち越す。
+ミカがバンクーバーの到着ロビーでエミリーと出会う。毎回の冒頭で、今いる場所と二人の目的を伝える。前回を知らなくても困りごとと結末がわかるようにし、次回には約束や小道具を一つ持ち越す。
 
 | 話 | 題名 | 場面と次回への接点 | ターゲット表現と目標 | 会話例 | 復習する回の番号 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | エミリーとの出会い | 引っ越し先で出会い、カフェに誘われる | Nice to meet you. で挨拶する | Nice to meet you, Emily. | 初回 |
-| 2 | 初めてのカフェ | カフェで注文し、夕食の相談をする | I'd like to … で注文する | I’d like to try a cinnamon roll. | 1 |
+| 1 | バンクーバー到着 | 荷物を受け取り、出迎えのエミリーに旅の感想を聞かれる | Could you help me? で助けを求める | Excuse me. Could you help me? | 初回 |
+| 2 | エミリーとの初めての会話 | Nice to meet you. の先へ。フライトの話から、食事と買い物の相談へ | How was …? で感想を尋ねて会話を続ける | How was your flight? — It was long, but I slept well. | 1 |
 | 3 | 二人でスーパーへ | スーパーで夕食の材料を探す | I'm looking for … で尋ねる | I’m looking for fresh tomatoes. | 2 |
 | 4 | 一緒に夕食を作る | 一緒に料理をして、翌日の約束をする | Make sure … で火の元の確認を頼む | Make sure you turn off the stove. | 3、1 |
 | 5 | 雨の日の待ち合わせ | 雨で待ち合わせに遅れる。傘を貸す | Take your time. で相手を安心させる | Take your time. I just got here. | 4、2 |
@@ -16,6 +16,8 @@
 | 8 | 週末の予定を立てる | 写真を見ながら週末の撮影先を決める | How about …? で提案する | How about a drive to the beach? | 7、5、2 |
 | 9 | 初めてのドライブ | ドライブ中に海岸への分岐で迷う | Are we supposed to …? で道順を確かめる | Are we supposed to turn left here? | 8、6、3 |
 | 10 | 海辺で将来の夢を語る | 海辺で写真を撮り、将来の仕事を語る | I want to … で夢を話す | I want to take pictures for a living. | 9、7、4 |
+
+第2話以降は企画案。旧第2話のカフェ注文（I’d like to …）は独立練習の候補。第1話の依頼表現は第2話で荷物、第4話で調理、第7話で写真、第15話候補で道案内に応用する。
 
 第4話の make sure は第5話で傘、第7話で持ち物、第10話でカメラの充電、第18話候補で仕事の締切に応用する。既存の空港版は別案。以前のカフェ編は独立した練習教材として残す。
 
