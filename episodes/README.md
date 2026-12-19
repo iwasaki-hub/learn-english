@@ -12,7 +12,11 @@
 
 原稿の “the right Friday” は予定と合う金曜日。今週だと明示する案は “Did you make sure you booked the flight for this Friday?”。本編の曜日と回想のセリフを合わせ、必要なら日付も併記する。[旧稿](../scripts/make-sure/archive)は比較用。
 
-## 次の旅の候補
+## 企画から次の制作へ
+
+[全10話の案](season-01.md)から題材を選び、[チェックリスト](template.md)を各話のフォルダにコピーする。[make sure の記入例](make-sure/README.md)は既存の空港版に対応。旅は複数ある舞台の一つ。
+
+## 旅行回の候補
 
 - ハワイのカフェで友達を待つ。雨宿り中の相手に “Take your time.”
 - イタリアでジェラートを注文する。指さしながら “I'd like to try this one.”
