@@ -4,16 +4,22 @@
 
 **心がほどける、英語の時間。** 日本人のミカとアメリカ人のエミリーが暮らし、仕事、趣味、旅の中で交わす会話から、自分で使えるひと言を学ぶ。各話の小さな困りごとはその回で解決し、二人の関係と以前に学んだ表現は次の話へ続く。日本語のナレーターが、初めて聞く人にもわかるように二人の会話を案内する。
 
-[全10話の企画案](episodes/season-01.md) · [各話の制作チェックリスト](episodes/template.md) · [学習と復習の設計](docs/learning.md)
+[全10話のターゲット表現](episodes/season-01.md) · [各話の制作チェックリスト](episodes/template.md) · [学習と復習の設計](docs/learning.md)
 
-## 制作中のエピソード
+## Season 1｜新しい生活の始まり
+
+**第1話　エミリーとの出会い**　エレベーターでひとり旅をしたバジルが、二人を引き合わせる。
+
+[演出付き台本](scripts/s01e01/direction.txt) · [読み上げ用](scripts/s01e01/voice.txt) · [制作メモ](episodes/s01e01/README.md)
+
+## 先行制作した教材
 
 | 題材 | 演出付き | 読み上げ用 | 画像 |
 | --- | --- | --- | --- |
 | カフェで言えなかったひと言 | [台本](scripts/cafe/direction.txt) | [音声原稿](scripts/cafe/voice.txt) | [7場面](assets/cafe/scenes) |
 | make sure と帰国便の予約日 | [台本](scripts/make-sure/direction.txt) | [音声原稿](scripts/make-sure/voice.txt) | [ホテルの前夜](assets/make-sure/hotel.png) |
 
-いずれも制作途中の原稿。公開順と正式なチャンネル名は未定。
+上記の教材はシーズン本編と別に保管。正式なチャンネル名は未定。
 
 ## 制作ガイド
 
