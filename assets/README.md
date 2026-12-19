@@ -14,3 +14,9 @@
 [サムネイル](cafe/thumbnail.jpg) · [原画](cafe/originals) · [16:9の本編用画像](cafe/scenes)
 
 ![カフェ編の7場面](cafe/check.jpg)
+
+## 空港編「Could you help me?」
+
+[本編用の26枚（16:9）](airport/scenes) · [台詞と画像番号の対応表](airport/scene-guide.txt) · [上下2カットずつの原画13枚](airport/originals)
+
+![空港での会話から機内までの26カット](airport/check.jpg)
