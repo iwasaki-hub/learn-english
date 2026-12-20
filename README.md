@@ -10,6 +10,12 @@
 
 [全10話のターゲット表現](episodes/season-01.md) · [各話の制作チェックリスト](episodes/template.md) · [学習と復習の設計](docs/learning.md)
 
+## ミカが英語を学ぶ理由
+
+世界を旅して、出会った人の暮らしを写真と英語で伝えたい。ミカが毎回書き残す英語日記は、やがて一冊の写真集になります。
+
+[鎌倉でのきっかけと、写真家になるまでの物語](docs/mika-story.md)
+
 ## Season 1｜新しい生活の始まり
 
 [![Diary 01 空港で迷った！](assets/s01e01/Mikas-English-Diary-01.jpg)](episodes/s01e01/README.md)
