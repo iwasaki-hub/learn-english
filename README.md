@@ -1,8 +1,8 @@
-# Learn English. See the world.
+# Mika's English Diary｜ミカの英語日記
 
-![バンクーバーの仲間たち](assets/stickman/Vancouver-Friends-Banner-v4.jpg)
+![バンクーバーの仲間たち](assets/stickman/Vancouver-Friends-Banner-v6.png)
 
-[二人のアイコン](assets/stickman/Mika-Emily-Icon-v2.png) · [スマホ表示見本](assets/stickman/mobile.jpg) · [7人と1匹の設定](characters/README.md)
+[二人のアイコン](assets/stickman/Mika-Emily-Icon-v2.png) · [スマホ表示見本](assets/stickman/mobile-v6.jpg) · [7人と1匹の設定](characters/README.md)
 
 春のバンクーバーを舞台にした手描きの棒人間シリーズ。ミカの白い花とエミリーの赤いメープルリーフが目印。
 
@@ -11,6 +11,8 @@
 [全10話のターゲット表現](episodes/season-01.md) · [各話の制作チェックリスト](episodes/template.md) · [学習と復習の設計](docs/learning.md)
 
 ## Season 1｜新しい生活の始まり
+
+[![Diary 01 空港で迷った！](assets/s01e01/Mikas-English-Diary-01.jpg)](episodes/s01e01/README.md)
 
 **第1話　バンクーバー到着｜Could you help me?**　荷物受取所を探すミカ。聞き取れなかった案内をもう一度聞き、到着ロビーで語学学校のエミリーに出会う。
 
@@ -27,7 +29,7 @@ A little English, a bigger world.　少しの英語で、世界が広がる。
 | カフェで言えなかったひと言 | [台本](scripts/cafe/direction.txt) | [音声原稿](scripts/cafe/voice.txt) | [7場面](assets/cafe/scenes) |
 | make sure と帰国便の予約日 | [台本](scripts/make-sure/direction.txt) | [音声原稿](scripts/make-sure/voice.txt) | [ホテルの前夜](assets/make-sure/hotel.png) |
 
-上記の教材はシーズン本編と別に保管。正式なチャンネル名は未定。
+上記の教材はシーズン本編と別に保管。
 
 ## 制作ガイド
 
