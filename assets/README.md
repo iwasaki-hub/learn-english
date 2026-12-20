@@ -1,10 +1,14 @@
 # 画像一覧
 
+## Diary 01｜空港で迷った！
+
+[サムネイル（1280×720）](s01e01/Mikas-English-Diary-01.jpg) · [原画](s01e01/originals/Diary-01.png)
+
 ## 現行の棒人間デザイン
 
-[二人のアイコン v2（800×800）](stickman/Mika-Emily-Icon-v2.png) · [集合バナー v4（2560×1440）](stickman/Vancouver-Friends-Banner-v4.jpg) · [原画](stickman/originals) · [過去案](stickman/archive)
+[二人のアイコン v2（800×800）](stickman/Mika-Emily-Icon-v2.png) · [集合バナー v6（2560×1440）](stickman/Vancouver-Friends-Banner-v6.png) · [原画](stickman/originals) · [過去案](stickman/archive)
 
-![中央表示の確認用](stickman/mobile.jpg)
+![中央表示の確認用](stickman/mobile-v6.jpg)
 
 [空港の試作](stickman/airport.png)はアクセント決定前。新しく描く際は[人物表](../characters/README.md)を優先する。
 
