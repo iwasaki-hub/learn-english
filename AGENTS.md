@@ -10,3 +10,4 @@
 - 新しい回は docs/learning.md と episodes/season-01.md を参照し、episodes/template.md を episodes/題材名/README.md に複製する。前後の話との接点、単独でわかる導入、今回の到達目標、復習先を先に決める。
 - 空港での荷物は baggage、荷物受取所は baggage claim、標識の絵柄は suitcase symbol とする。到着動線に架空の店を置かない。
 - 演出稿には話者と使用言語を記し、3人の声を先に確認してから絵コンテを確定する。配分は characters/README.md を目安とし、音声生成前の見積もりと試聴後の実測を分ける。
+- 台本はミカの物語を中心にする。docs/production.md に沿い、教科書調の解説や視聴者への説教、学習を迫る締めを避ける。
