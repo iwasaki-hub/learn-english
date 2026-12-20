@@ -4,6 +4,8 @@
 
 [サムネイル（1280×720）](s01e01/Mikas-English-Diary-01.jpg) · [原画](s01e01/originals/Diary-01.png)
 
+[本編のシーン画像48枚とVrew用対応表](s01e01/youtube-v2/)
+
 ## 現行の棒人間デザイン
 
 [二人のアイコン v2（800×800）](stickman/Mika-Emily-Icon-v2.png) · [集合バナー v6（2560×1440）](stickman/Vancouver-Friends-Banner-v6.png) · [原画](stickman/originals) · [過去案](stickman/archive)
