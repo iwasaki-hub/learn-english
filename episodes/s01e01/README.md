@@ -12,7 +12,7 @@
 
 荷物は baggage、場所は baggage claim。suitcase symbol は絵柄、Which bag is yours? は個々の荷物を区別する場面。店を経由する道案内は使わない。
 
-話者別台本の空港スタッフ・練習相手はエミリー役、機内放送はナレーター役が兼ねる案。本人の登場は到着ロビーから。旧・成田出発編の[26枚](../../assets/airport/check.jpg)は比較用。現行版の絵コンテは試聴後に決める。
+話者別台本の空港スタッフ・練習相手はエミリー役、機内放送はナレーター役が兼ねる案。本人の登場は到着ロビーから。旧・成田出発編の[26枚](../../assets/airport/check.jpg)は比較用。[棒人間の会話試作](../../assets/stickman/airport.png)はミカの花を追加する前のもの。[バンクーバー版の3D画像一覧](../../assets/vancouver/check.jpg)と[台詞対応表](../../assets/vancouver/scene-guide.txt)は構図の参考。棒人間の本編画像は未制作。現行版の絵コンテは試聴後に決める。
 
 ## 脚本と制作の確認
 

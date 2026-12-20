@@ -1,6 +1,10 @@
 # Learn English. See the world.
 
-![ワイキキの海を眺めるミカとエミリー](assets/banners/Mika-Emily-Hawaii.jpg)
+![バンクーバーの仲間たち](assets/stickman/Vancouver-Friends-Banner-v4.jpg)
+
+[二人のアイコン](assets/stickman/Mika-Emily-Icon-v2.png) · [スマホ表示見本](assets/stickman/mobile.jpg) · [7人と1匹の設定](characters/README.md)
+
+春のバンクーバーを舞台にした手描きの棒人間シリーズ。ミカの白い花とエミリーの赤いメープルリーフが目印。
 
 **心がほどける、英語の時間。** 日本人のミカとカナダ人のエミリーが暮らし、仕事、趣味、旅の中で交わす会話から、自分で使えるひと言を学ぶ。各話の小さな困りごとはその回で解決し、二人の関係と以前に学んだ表現は次の話へ続く。日本語のナレーターが、初めて聞く人にもわかるように二人の会話を案内する。
 
@@ -13,6 +17,8 @@
 A little English, a bigger world.　少しの英語で、世界が広がる。
 
 [話者別台本](scripts/s01e01/direction.txt) · [読み上げ用](scripts/s01e01/voice.txt) · [制作メモ](episodes/s01e01/README.md)
+
+[空港での会話の試作](assets/stickman/airport.png) · [旧3D案の28カット](assets/vancouver/check.jpg)
 
 ## 先行制作した教材
 

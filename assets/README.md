@@ -1,6 +1,22 @@
 # 画像一覧
 
-[チャンネルアイコン](branding/icon.png) · [人物の最新見本](make-sure/hotel.png) · [修正過程の5枚](make-sure/history)
+## 現行の棒人間デザイン
+
+[二人のアイコン v2（800×800）](stickman/Mika-Emily-Icon-v2.png) · [集合バナー v4（2560×1440）](stickman/Vancouver-Friends-Banner-v4.jpg) · [原画](stickman/originals) · [過去案](stickman/archive)
+
+![中央表示の確認用](stickman/mobile.jpg)
+
+[空港の試作](stickman/airport.png)はアクセント決定前。新しく描く際は[人物表](../characters/README.md)を優先する。
+
+## バンクーバー到着編の3D比較素材
+
+[28カット](vancouver/scenes) · [一覧](vancouver/check.jpg) · [台詞対応表](vancouver/scene-guide.txt) · [4分割原画](vancouver/originals)
+
+原画0〜4は左上、右上、左下、右下の順に01〜20。原画5は21・22・23・28、原画6は24〜27。空港の風景は創作。
+
+## 旧3Dデザイン
+
+[旧チャンネルアイコン](branding/icon.png) · [旧人物見本](make-sure/hotel.png) · [修正過程の5枚](make-sure/history)
 
 | バナー | 文字なし原画 | 中央の表示見本 |
 | --- | --- | --- |
@@ -17,7 +33,7 @@
 
 ## 旧・成田出発編「Could you help me?」
 
-以下は旧稿用の素材。[バンクーバー到着編](../episodes/s01e01/README.md)の画像は未制作。
+以下は旧稿用の素材。[バンクーバー到着編](../episodes/s01e01/README.md)とは別の素材。
 
 [本編用の26枚（16:9）](airport/scenes) · [台詞と画像番号の対応表](airport/scene-guide.txt) · [上下2カットずつの原画13枚](airport/originals)
 
