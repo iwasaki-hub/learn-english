@@ -16,6 +16,18 @@
 
 話者別台本の空港スタッフ・練習相手はエミリー役、機内放送はナレーター役が兼ねる案。本人の登場は到着ロビーから。旧・成田出発編の[26枚](../../assets/airport/check.jpg)は比較用。[棒人間の会話試作](../../assets/stickman/airport.png)はミカの花を追加する前のもの。[バンクーバー版の3D画像一覧](../../assets/vancouver/check.jpg)と[台詞対応表](../../assets/vancouver/scene-guide.txt)は構図の参考。棒人間の本編画像は未制作。現行版の絵コンテは試聴後に決める。
 
+## Diary 01｜My First Day in Vancouver
+
+演出案。機窓から見える雪山をミカが撮る。到着ロビーでノートを開く場面で、同じ景色の写真をページに重ねる。写真集の夢はまだ説明しない。次に顔を上げると、エミリーの持つボードが見える。
+
+日記の表示案（読み上げ稿への追加なし）
+
+> Today, I arrived in Vancouver.
+>
+> I was nervous, but I asked for help in English.
+>
+> It was a small step, but I'm proud of myself.
+
 ## 脚本と制作の確認
 
 - [ ] 困りごと→問い→答えの会話を作る。冒頭の再演と別場面の練習3問を含める。
