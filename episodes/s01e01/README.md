@@ -2,6 +2,8 @@
 
 ![Diary 01 空港で迷った！](../../assets/s01e01/Mikas-English-Diary-01.jpg)
 
+[シーン画像48枚・最終原稿252段落の対応表](../../assets/s01e01/youtube-v2/)
+
 [Vrew用全文](../../scripts/s01e01/voice.txt) · [話者別台本](../../scripts/s01e01/direction.txt) · [旧稿「エミリーとの出会い」](../../scripts/s01e01/archive/basil)
 
 春のバンクーバー国際空港。初回のため前提知識は不要。ミカと一緒に、知らない人に英語で助けを求める。
