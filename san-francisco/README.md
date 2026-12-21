@@ -21,12 +21,25 @@
 
 ## 共通素材 ｜ カフェのナレーター
 
-| [正面](assets/narrator/originals/cafe-front.png) | [語りかけ](assets/narrator/originals/cafe-gesture.png) |
+| [正面](assets/narrator/originals/cafe-front-v2.png) | [語りかけ](assets/narrator/originals/cafe-gesture-v2.png) |
 | --- | --- |
-| ![日記を開いて正面を向くナレーター](assets/narrator/originals/cafe-front.png) | ![体を傾け、手を添えて語りかけるナレーター](assets/narrator/originals/cafe-gesture.png) |
+| ![日記を開いて正面を向くナレーター](assets/narrator/originals/cafe-front-v2.png) | ![体を傾け、手を添えて語りかけるナレーター](assets/narrator/originals/cafe-gesture-v2.png) |
+
+旧版の原画　[正面](assets/narrator/originals/cafe-front.png)・[語りかけ](assets/narrator/originals/cafe-gesture.png)
 
 ## 第1話 ｜ My First Day in San Francisco
 
 [Part 1 ｜ Opening 確定稿](scripts/s01e01/01_Opening.txt) は英語ナレーター用の読み上げ原稿。Vrewにそのまま貼り付けられる。
+
+### オープニングの画像切り替え案
+
+| 原稿の段落 | 切り替える台詞 | 画像 |
+| --- | --- | --- |
+| 1〜3 | Welcome to Mika's English Diary. | [正面](assets/narrator/originals/cafe-front-v2.png) |
+| 4〜5 | Don't worry, I'll speak slowly and clearly. | [語りかけ](assets/narrator/originals/cafe-gesture-v2.png) |
+| 6〜10 | Now, let me introduce you to Mika. | [ミカの到着](assets/s01e01/originals/mika-arrival.png) |
+| 11 | All right, are you ready? Okay, let's begin. | [語りかけ](assets/narrator/originals/cafe-gesture-v2.png) |
+
+![ゴールデンゲートブリッジを望むミカ](assets/s01e01/originals/mika-arrival.png)
 
 本編とエンディングの原稿、収録音声、本編の背景画像は未制作。旧版のカナダの地名、空港案内、大学関係者の役割をそのまま流用しない。
