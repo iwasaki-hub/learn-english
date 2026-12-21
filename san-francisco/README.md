@@ -58,4 +58,11 @@
 6. [入国審査の終了](assets/s01e01/part2/06.png)
 7. [到着ロビーで迎えるエミリー](assets/s01e01/part2/07.png)
 
+## 第1話 Part 3 ｜ エンディング画像（原画）
+
+| 画像 | 切り替える台詞 |
+| --- | --- |
+| [01 空港での初対面](assets/s01e01/part3/01.png) | And remember that sign with Mika's name on it? |
+| [02 銀行での口座開設](assets/s01e01/part3/02.png) | She needs to open a bank account. |
+
 収録音声は未制作。旧版のカナダの地名、空港案内、大学関係者の役割をそのまま流用しない。
