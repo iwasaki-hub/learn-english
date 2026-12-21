@@ -31,6 +31,8 @@
 
 ## 第1話 ｜ My First Day in San Francisco
 
+[YouTubeサムネイル（英語版・確定稿）｜My First Time at U.S. Immigration · EPISODE 1](assets/s01e01/thumbnail/episode-01-en.png)
+
 [Part 1 ｜ Opening 確定稿](scripts/s01e01/01_Opening.txt) は英語ナレーター用の読み上げ原稿。Vrewにそのまま貼り付けられる。
 
 [Part 2 ｜ The Immigration Line 確定稿](scripts/s01e01/02_The_Immigration_Line.txt) はミカの語りと入国審査官との会話を収めたVrew用原稿。
