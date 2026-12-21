@@ -21,11 +21,13 @@
 
 ## 共通素材 ｜ カフェのナレーター
 
-| [正面](assets/narrator/originals/cafe-front-v2.png) | [語りかけ](assets/narrator/originals/cafe-gesture-v2.png) |
-| --- | --- |
-| ![日記を開いて正面を向くナレーター](assets/narrator/originals/cafe-front-v2.png) | ![体を傾け、手を添えて語りかけるナレーター](assets/narrator/originals/cafe-gesture-v2.png) |
+髪色、ハイライト、毛先のウェーブは正面版を基準にする。
 
-旧版の原画　[正面](assets/narrator/originals/cafe-front.png)・[語りかけ](assets/narrator/originals/cafe-gesture.png)
+| [正面](assets/narrator/originals/cafe-front-v2.png) | [語りかけ](assets/narrator/originals/cafe-gesture-v3.png) |
+| --- | --- |
+| ![日記を開いて正面を向くナレーター](assets/narrator/originals/cafe-front-v2.png) | ![体を傾け、手を添えて語りかけるナレーター](assets/narrator/originals/cafe-gesture-v3.png) |
+
+旧版の原画　[正面](assets/narrator/originals/cafe-front.png)・[語りかけ](assets/narrator/originals/cafe-gesture.png)・[語りかけ v2](assets/narrator/originals/cafe-gesture-v2.png)
 
 ## 第1話 ｜ My First Day in San Francisco
 
@@ -36,9 +38,9 @@
 | 原稿の段落 | 切り替える台詞 | 画像 |
 | --- | --- | --- |
 | 1〜3 | Welcome to Mika's English Diary. | [正面](assets/narrator/originals/cafe-front-v2.png) |
-| 4〜5 | Don't worry, I'll speak slowly and clearly. | [語りかけ](assets/narrator/originals/cafe-gesture-v2.png) |
+| 4〜5 | Don't worry, I'll speak slowly and clearly. | [語りかけ](assets/narrator/originals/cafe-gesture-v3.png) |
 | 6〜10 | Now, let me introduce you to Mika. | [ミカの到着](assets/s01e01/originals/mika-arrival.png) |
-| 11 | All right, are you ready? Okay, let's begin. | [語りかけ](assets/narrator/originals/cafe-gesture-v2.png) |
+| 11 | All right, are you ready? Okay, let's begin. | [語りかけ](assets/narrator/originals/cafe-gesture-v3.png) |
 
 ![ゴールデンゲートブリッジを望むミカ](assets/s01e01/originals/mika-arrival.png)
 
