@@ -19,8 +19,14 @@
 
 一話で描くのは一つの出来事。ミカが何をしたかったのか、何に戸惑い、どう感じたかを追ううちに、言葉の意味も伝わるようにする。表現の候補は制作メモにとどめる。
 
+## 共通素材 ｜ カフェのナレーター
+
+| [正面](assets/narrator/originals/cafe-front.png) | [語りかけ](assets/narrator/originals/cafe-gesture.png) |
+| --- | --- |
+| ![日記を開いて正面を向くナレーター](assets/narrator/originals/cafe-front.png) | ![体を傾け、手を添えて語りかけるナレーター](assets/narrator/originals/cafe-gesture.png) |
+
 ## 第1話 ｜ My First Day in San Francisco
 
 [Part 1 ｜ Opening 確定稿](scripts/s01e01/01_Opening.txt) は英語ナレーター用の読み上げ原稿。Vrewにそのまま貼り付けられる。
 
-本編とエンディングの原稿、収録音声、サンフランシスコの背景画像は未制作。旧版のカナダの地名、空港案内、大学関係者の役割をそのまま流用しない。
+本編とエンディングの原稿、収録音声、本編の背景画像は未制作。旧版のカナダの地名、空港案内、大学関係者の役割をそのまま流用しない。
