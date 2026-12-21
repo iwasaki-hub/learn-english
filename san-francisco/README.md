@@ -9,6 +9,7 @@
 | [人物と舞台](characters.md) | 留学の動機、ミカとエミリーの関係、将来の夢 |
 | [Season 1 全10話](season-01.md) | その日の出来事、自然な英語表現、次の話とのつながり |
 | [制作ガイド](production.md) | 英語の3パート原稿、英語字幕、Vrewでの分割編集、試聴 |
+| [Gemini用の英文校正プロンプト](prompts/gemini-proofreading.md) | 各パートの校正と全編の通し確認 |
 
 ## 企画の範囲
 
